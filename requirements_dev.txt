@@ -5,7 +5,7 @@ cfgv==3.5.0
 charset-normalizer==3.5.2
 click==8.5.0
 distlib==0.4.4
-filelock==4.3.0
+filelock==4.3.2
 identify==2.6.20
 idna==3.20
 iniconfig==2.3.1
@@ -21,7 +21,7 @@ pre-commit==4.7.0
 pytest==9.2.0
 pytest-randomly==5.0.0
 pytest-responses==0.6.0
-PyYAML==6.0.3
+PyYAML==6.0.4
 requests==2.34.2
 responses==0.26.3
 ruff==0.0.283
@@ -32,4 +32,4 @@ types-requests==2.33.0.20261030
 types-urllib3==1.26.25.14
 typing_extensions==4.16.0
 urllib3==2.8.0
-virtualenv==21.15.2
+virtualenv==21.15.14
