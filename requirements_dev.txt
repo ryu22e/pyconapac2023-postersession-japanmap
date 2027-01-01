@@ -3,7 +3,7 @@ black==26.10.1
 certifi==2026.11.20
 cfgv==3.5.0
 charset-normalizer==3.5.3
-click==8.5.0
+click==8.5.1
 distlib==0.4.4
 filelock==4.3.2
 identify==2.6.20
